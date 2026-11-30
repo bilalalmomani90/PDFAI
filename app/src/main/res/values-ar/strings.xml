@@ -2,5 +2,164 @@
 <resources>
     <string name="app_name">PDFAI</string>
     <string name="app_tagline">AI-Powered PDF Intelligence</string>
-    <string name="phase_notice">نسخة الأساس (المرحلة 1). الشاشة الرئيسية ومسار المعالجة يأتيان في المراحل التالية.</string>
+
+    <!-- Common -->
+    <string name="common_back">رجوع</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_view_all">عرض الكل</string>
+    <string name="common_in_development">قيد التطوير</string>
+
+    <!-- Home -->
+    <string name="home_pick_title">اختر ملف PDF</string>
+    <string name="home_pick_subtitle">اضغط لاختيار ملف من جهازك</string>
+    <string name="home_inspecting">جارٍ فحص الملف…</string>
+    <string name="home_invalid_unreadable">تعذّر فتح هذا الملف، أو أنه ليس PDF سليماً.</string>
+    <string name="home_invalid_password">هذا الملف محمي بكلمة مرور. أزل الحماية أولاً.</string>
+    <string name="home_pick_another">اختر ملفاً آخر</string>
+    <string name="home_change_file">تغيير الملف</string>
+    <string name="home_start_full">ابدأ المعالجة الشاملة</string>
+    <string name="home_reason_pick">اختر ملف PDF أولاً.</string>
+    <string name="home_reason_inspecting">انتظر حتى يكتمل فحص الملف.</string>
+    <string name="home_reason_invalid">لا يمكن معالجة هذا الملف.</string>
+    <string name="home_scope_note">في هذه النسخة تعمل مرحلتان: تحليل بنية المستند، واستخراج النص من الطبقة النصية في الملف. بقية المراحل قيد التطوير ولا تُحاكى.</string>
+    <string name="home_tools">الأدوات</string>
+    <string name="home_tools_show_all">عرض الكل</string>
+    <string name="home_tools_show_less">عرض أقل</string>
+    <string name="home_recent">ملفاتك السابقة</string>
+    <string name="home_recent_empty">لا توجد ملفات معالجة بعد.</string>
+
+    <!-- File info -->
+    <string name="info_size">الحجم</string>
+    <string name="info_pages">عدد الصفحات</string>
+    <string name="info_processed_before">عُولج سابقاً</string>
+    <string name="info_open_results">افتح النتائج</string>
+    <string name="confirm_restart_title">إعادة المعالجة؟</string>
+    <string name="confirm_restart_body">ستستبدل المعالجة الجديدة النتائج المحفوظة لهذا الملف.</string>
+    <string name="confirm_restart_yes">أعد المعالجة</string>
+
+    <!-- Tools -->
+    <string name="tool_available">متاح</string>
+    <string name="tool_analysis">تحليل المستند</string>
+    <string name="tool_summary">التلخيص</string>
+    <string name="tool_translation">الترجمة</string>
+    <string name="tool_text">استخراج النصوص</string>
+    <string name="tool_ocr">التعرف على النص (OCR)</string>
+    <string name="tool_data">استخراج البيانات</string>
+    <string name="tool_qa">الأسئلة والأجوبة</string>
+    <string name="tool_quiz">الاختبارات</string>
+    <string name="tool_flashcards">البطاقات التعليمية</string>
+    <string name="tool_mindmap">الخرائط الذهنية</string>
+    <string name="tool_notes">الملاحظات</string>
+
+    <!-- Library -->
+    <string name="library_title">ملفاتك</string>
+    <string name="library_delete_title">حذف بيانات هذا الملف؟</string>
+    <string name="library_delete_body">لا يُحذف ملف PDF نفسه، بل النتائج والسجلات المحفوظة داخل PDFAI فقط.</string>
+    <string name="row_pages_date">%1$d صفحة · %2$s</string>
+    <string name="doc_status_ready">نتائج جاهزة</string>
+    <string name="doc_status_none">لم تُعالج</string>
+
+    <!-- Processing -->
+    <string name="processing_title">المعالجة</string>
+    <string name="processing_percent">%1$d%%</string>
+    <string name="processing_scope_note">تُحسب النسبة على المراحل المتاحة في هذه النسخة فقط.</string>
+    <string name="processing_background_note">يمكنك الرجوع، وتستمر المعالجة ما دام التطبيق مفتوحاً. إن أُغلق التطبيق يُحفظ التقدم وتتابع من آخر نقطة محفوظة.</string>
+    <string name="status_idle">لم تبدأ بعد</string>
+    <string name="status_running_stage">المرحلة الحالية: %1$s</string>
+    <string name="status_paused">متوقفة مؤقتاً. التقدم محفوظ.</string>
+    <string name="status_completed">اكتملت المعالجة</string>
+    <string name="status_failed">توقفت المعالجة</string>
+    <string name="error_password">الملف محمي بكلمة مرور.</string>
+    <string name="error_unreadable">تعذّر فتح الملف الأصلي. ربما نُقل أو حُذف.</string>
+    <string name="error_other">حدث خطأ غير متوقع.</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">متابعة</string>
+    <string name="action_start">ابدأ</string>
+    <string name="action_retry">أعد المحاولة</string>
+    <string name="action_view_results">عرض النتائج</string>
+    <string name="stage_pages">الصفحة %1$d من %2$d</string>
+    <string name="stage_structure">قراءة الملف وتحليل بنيته</string>
+    <string name="stage_text">استخراج النص والتعرف على اللغة</string>
+    <string name="stage_chapters">تقسيم المستند إلى فصول وأقسام</string>
+    <string name="stage_summaries">الملخصات</string>
+    <string name="stage_insights">الأفكار والمعلومات والكيانات</string>
+    <string name="stage_tables">الجداول والبيانات</string>
+    <string name="stage_learning">المحتوى التعليمي (أسئلة، اختبارات، بطاقات)</string>
+    <string name="stage_report">الملاحظات والخريطة الذهنية والتقرير النهائي</string>
+
+    <!-- Results -->
+    <string name="results_title">النتائج</string>
+    <string name="results_ready">جاهزة</string>
+    <string name="results_none">لا توجد نتائج بعد.</string>
+    <string name="preview_pages">%1$d صفحة</string>
+    <string name="method_local">تحليل محلي</string>
+    <string name="res_summary">الملخص العام</string>
+    <string name="res_chapters">ملخصات الفصول</string>
+    <string name="res_text">النص المستخرج</string>
+    <string name="res_translation">الترجمة</string>
+    <string name="res_key_ideas">الأفكار الرئيسية</string>
+    <string name="res_info">المعلومات المستخرجة</string>
+    <string name="res_qa">الأسئلة والأجوبة</string>
+    <string name="res_quiz">الاختبارات</string>
+    <string name="res_flashcards">البطاقات التعليمية</string>
+    <string name="res_mindmap">الخريطة الذهنية</string>
+    <string name="res_notes">الملاحظات</string>
+    <string name="res_report">التقرير النهائي</string>
+    <string name="viewer_prev">السابق</string>
+    <string name="viewer_next">التالي</string>
+    <string name="viewer_list">قائمة النتائج</string>
+    <string name="viewer_missing">هذه النتيجة غير متاحة.</string>
+    <string name="structure_pages">عدد الصفحات</string>
+    <string name="structure_page_size">مقاس الصفحة</string>
+    <string name="structure_page_size_uniform">%1$d × %2$d نقطة</string>
+    <string name="structure_page_size_mixed">أحجام متفاوتة (من %1$d × %2$d إلى %3$d × %4$d نقطة)</string>
+    <string name="structure_orientation">اتجاه الصفحات</string>
+    <string name="structure_orientation_value">طولي: %1$d · عرضي: %2$d</string>
+    <string name="structure_note">يخص هذا التحليل بنية الملف فقط. استخراج النص والتلخيص غير متاحين بعد.</string>
+
+    <!-- Text extraction (phase 5) -->
+    <string name="method_text_layer">استخراج من طبقة النص</string>
+    <string name="preview_text">%1$d صفحة فيها نص</string>
+    <string name="error_memory">الملف أكبر من أن تتحمله ذاكرة هذا الجهاز.</string>
+    <string name="text_lang_label">اللغة</string>
+    <string name="text_lang_approx_note">اللغة مقدّرة من النص (نوع الكتابة والكلمات الشائعة)، وقد تخطئ في المستندات القصيرة أو المختلطة.</string>
+    <string name="text_pages_with_text">صفحات فيها نص</string>
+    <string name="text_pages_empty">صفحات بلا طبقة نصية</string>
+    <string name="text_chars">الأحرف</string>
+    <string name="text_words">الكلمات</string>
+    <string name="text_empty_note">الصفحات التي بلا طبقة نصية قد تكون صوراً ممسوحة. التعرف على النص (OCR) قيد التطوير.</string>
+    <string name="text_quality_title">فحوص جودة النص العربي</string>
+    <string name="text_quality_ok">لم تكشف الفحوص الآلية مشكلات.</string>
+    <string name="text_flag_presentation">يخزّن الملف الحروف العربية بأشكالها المطبعية. حُوِّلت إلى الحروف العادية.</string>
+    <string name="text_flag_spaced">كثير من الحروف المنفصلة: قد تكون الحروف مفككة.</string>
+    <string name="text_flag_reversed">قد يكون ترتيب حروف الكلمات مقلوباً.</string>
+    <string name="text_flag_garbled">وُجدت رموز غير مقروءة.</string>
+    <string name="text_quality_note">هذه مؤشرات آلية لا حكم نهائي. راجع نص الصفحة أدناه.</string>
+    <string name="text_page_title">نص الصفحة</string>
+    <string name="text_prev_page">الصفحة السابقة</string>
+    <string name="text_next_page">الصفحة التالية</string>
+    <string name="text_page_empty">لا توجد طبقة نصية في هذه الصفحة. قد تكون صورة.</string>
+    <string name="text_selectable_hint">اضغط مطولاً على النص لتحديده ونسخه.</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_fa">الفارسية</string>
+    <string name="lang_ur">الأردية</string>
+    <string name="lang_en">الإنجليزية</string>
+    <string name="lang_fr">الفرنسية</string>
+    <string name="lang_es">الإسبانية</string>
+    <string name="lang_de">الألمانية</string>
+    <string name="lang_it">الإيطالية</string>
+    <string name="lang_pt">البرتغالية</string>
+    <string name="lang_tr">التركية</string>
+    <string name="lang_ru">الروسية</string>
+    <string name="lang_uk">الأوكرانية</string>
+    <string name="lang_el">اليونانية</string>
+    <string name="lang_he">العبرية</string>
+    <string name="lang_zh">الصينية</string>
+    <string name="lang_ja">اليابانية</string>
+    <string name="lang_ko">الكورية</string>
+    <string name="lang_devanagari">الكتابة الديفاناغارية</string>
+    <string name="lang_cyrillic">الكتابة السيريلية</string>
+    <string name="lang_latin_unknown">كتابة لاتينية (اللغة غير واضحة)</string>
+    <string name="lang_unknown">النص غير كافٍ للتحديد</string>
 </resources>

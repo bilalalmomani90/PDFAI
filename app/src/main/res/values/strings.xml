@@ -2,5 +2,164 @@
 <resources>
     <string name="app_name">PDFAI</string>
     <string name="app_tagline">AI-Powered PDF Intelligence</string>
-    <string name="phase_notice">Foundation build (Phase 1). The home screen and the processing pipeline arrive in the next phases.</string>
+
+    <!-- Common -->
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_view_all">View all</string>
+    <string name="common_in_development">In development</string>
+
+    <!-- Home -->
+    <string name="home_pick_title">Choose a PDF file</string>
+    <string name="home_pick_subtitle">Tap to pick a file from your device</string>
+    <string name="home_inspecting">Checking the file…</string>
+    <string name="home_invalid_unreadable">This file cannot be opened or is not a valid PDF.</string>
+    <string name="home_invalid_password">This file is password-protected. Remove the password first.</string>
+    <string name="home_pick_another">Choose another file</string>
+    <string name="home_change_file">Change file</string>
+    <string name="home_start_full">Start full processing</string>
+    <string name="home_reason_pick">Choose a PDF file first.</string>
+    <string name="home_reason_inspecting">Please wait while the file is checked.</string>
+    <string name="home_reason_invalid">This file cannot be processed.</string>
+    <string name="home_scope_note">In this version two stages run: structure analysis and text extraction from the text layer of the file. The other stages are still in development and are not simulated.</string>
+    <string name="home_tools">Tools</string>
+    <string name="home_tools_show_all">Show all</string>
+    <string name="home_tools_show_less">Show less</string>
+    <string name="home_recent">Your recent files</string>
+    <string name="home_recent_empty">No processed files yet.</string>
+
+    <!-- File info -->
+    <string name="info_size">Size</string>
+    <string name="info_pages">Pages</string>
+    <string name="info_processed_before">Processed before</string>
+    <string name="info_open_results">Open results</string>
+    <string name="confirm_restart_title">Process again?</string>
+    <string name="confirm_restart_body">New processing will replace the saved results of this file.</string>
+    <string name="confirm_restart_yes">Process again</string>
+
+    <!-- Tools -->
+    <string name="tool_available">Available</string>
+    <string name="tool_analysis">Document analysis</string>
+    <string name="tool_summary">Summarization</string>
+    <string name="tool_translation">Translation</string>
+    <string name="tool_text">Text extraction</string>
+    <string name="tool_ocr">Text recognition (OCR)</string>
+    <string name="tool_data">Data extraction</string>
+    <string name="tool_qa">Questions and answers</string>
+    <string name="tool_quiz">Quizzes</string>
+    <string name="tool_flashcards">Flashcards</string>
+    <string name="tool_mindmap">Mind maps</string>
+    <string name="tool_notes">Notes</string>
+
+    <!-- Library -->
+    <string name="library_title">Your files</string>
+    <string name="library_delete_title">Delete this file\'s data?</string>
+    <string name="library_delete_body">The PDF itself is not deleted. Only the saved results and records inside PDFAI are removed.</string>
+    <string name="row_pages_date">%1$d pages · %2$s</string>
+    <string name="doc_status_ready">Results ready</string>
+    <string name="doc_status_none">Not processed</string>
+
+    <!-- Processing -->
+    <string name="processing_title">Processing</string>
+    <string name="processing_percent">%1$d%%</string>
+    <string name="processing_scope_note">Progress counts only the stages available in this version.</string>
+    <string name="processing_background_note">You can go back; processing continues while the app is open. If the app is closed, progress is saved and resumes from the last saved point.</string>
+    <string name="status_idle">Not started yet</string>
+    <string name="status_running_stage">Current stage: %1$s</string>
+    <string name="status_paused">Paused. Progress is saved.</string>
+    <string name="status_completed">Processing finished</string>
+    <string name="status_failed">Processing stopped</string>
+    <string name="error_password">The file is password-protected.</string>
+    <string name="error_unreadable">The original file cannot be opened. It may have been moved or deleted.</string>
+    <string name="error_other">An unexpected error occurred.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_start">Start</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_view_results">View results</string>
+    <string name="stage_pages">Page %1$d of %2$d</string>
+    <string name="stage_structure">Reading the file and analyzing its structure</string>
+    <string name="stage_text">Text extraction and language detection</string>
+    <string name="stage_chapters">Splitting into chapters and sections</string>
+    <string name="stage_summaries">Summaries</string>
+    <string name="stage_insights">Key ideas, information and entities</string>
+    <string name="stage_tables">Tables and data</string>
+    <string name="stage_learning">Learning content (Q&amp;A, quizzes, flashcards)</string>
+    <string name="stage_report">Notes, mind map and final report</string>
+
+    <!-- Results -->
+    <string name="results_title">Results</string>
+    <string name="results_ready">Ready</string>
+    <string name="results_none">No results yet.</string>
+    <string name="preview_pages">%1$d pages</string>
+    <string name="method_local">Local analysis</string>
+    <string name="res_summary">Overall summary</string>
+    <string name="res_chapters">Chapter summaries</string>
+    <string name="res_text">Extracted text</string>
+    <string name="res_translation">Translation</string>
+    <string name="res_key_ideas">Key ideas</string>
+    <string name="res_info">Extracted information</string>
+    <string name="res_qa">Questions and answers</string>
+    <string name="res_quiz">Quizzes</string>
+    <string name="res_flashcards">Flashcards</string>
+    <string name="res_mindmap">Mind map</string>
+    <string name="res_notes">Notes</string>
+    <string name="res_report">Final report</string>
+    <string name="viewer_prev">Previous</string>
+    <string name="viewer_next">Next</string>
+    <string name="viewer_list">Results list</string>
+    <string name="viewer_missing">This result is not available.</string>
+    <string name="structure_pages">Pages</string>
+    <string name="structure_page_size">Page size</string>
+    <string name="structure_page_size_uniform">%1$d × %2$d pt</string>
+    <string name="structure_page_size_mixed">Mixed sizes (%1$d × %2$d to %3$d × %4$d pt)</string>
+    <string name="structure_orientation">Orientation</string>
+    <string name="structure_orientation_value">Portrait: %1$d · Landscape: %2$d</string>
+    <string name="structure_note">This analysis covers the file structure only. Text extraction and summaries are not available yet.</string>
+
+    <!-- Text extraction (phase 5) -->
+    <string name="method_text_layer">Text layer extraction</string>
+    <string name="preview_text">%1$d pages with text</string>
+    <string name="error_memory">The file is too large for the memory of this device.</string>
+    <string name="text_lang_label">Language</string>
+    <string name="text_lang_approx_note">The language is estimated from the text (script and common words). It can be wrong for short or mixed documents.</string>
+    <string name="text_pages_with_text">Pages with text</string>
+    <string name="text_pages_empty">Pages without a text layer</string>
+    <string name="text_chars">Characters</string>
+    <string name="text_words">Words</string>
+    <string name="text_empty_note">Pages without a text layer may be scanned images. Text recognition (OCR) is still in development.</string>
+    <string name="text_quality_title">Arabic text quality checks</string>
+    <string name="text_quality_ok">The automatic checks found no problems.</string>
+    <string name="text_flag_presentation">The file stores Arabic letters in presentation forms. They were converted to normal letters.</string>
+    <string name="text_flag_spaced">Many separated single letters: letters may be split apart.</string>
+    <string name="text_flag_reversed">The letter order of words may be reversed.</string>
+    <string name="text_flag_garbled">Unreadable characters were found.</string>
+    <string name="text_quality_note">These are automatic hints, not a final verdict. Check the page text below.</string>
+    <string name="text_page_title">Page text</string>
+    <string name="text_prev_page">Previous page</string>
+    <string name="text_next_page">Next page</string>
+    <string name="text_page_empty">No text layer on this page. It may be an image.</string>
+    <string name="text_selectable_hint">Long-press the text to select and copy it.</string>
+    <string name="lang_ar">Arabic</string>
+    <string name="lang_fa">Persian</string>
+    <string name="lang_ur">Urdu</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">French</string>
+    <string name="lang_es">Spanish</string>
+    <string name="lang_de">German</string>
+    <string name="lang_it">Italian</string>
+    <string name="lang_pt">Portuguese</string>
+    <string name="lang_tr">Turkish</string>
+    <string name="lang_ru">Russian</string>
+    <string name="lang_uk">Ukrainian</string>
+    <string name="lang_el">Greek</string>
+    <string name="lang_he">Hebrew</string>
+    <string name="lang_zh">Chinese</string>
+    <string name="lang_ja">Japanese</string>
+    <string name="lang_ko">Korean</string>
+    <string name="lang_devanagari">Devanagari script</string>
+    <string name="lang_cyrillic">Cyrillic script</string>
+    <string name="lang_latin_unknown">Latin script (language unclear)</string>
+    <string name="lang_unknown">Not enough text to tell</string>
 </resources>

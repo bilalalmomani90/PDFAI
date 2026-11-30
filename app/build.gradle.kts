@@ -4,8 +4,8 @@ plugins {
 }
 
 // Version is bumped on every release. Keep PROJECT_INFO.txt in sync.
-val appVersionName = "0.1.1"
-val appVersionCode = 2
+val appVersionName = "0.5.0"
+val appVersionCode = 5
 
 android {
     // TODO: confirm the final applicationId before the first Play Store upload.
@@ -49,5 +49,6 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.pdfbox.android)
     debugImplementation(libs.androidx.compose.ui.tooling)
 }
